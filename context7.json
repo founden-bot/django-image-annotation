@@ -1,0 +1,17 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "Image Annotation for Django",
+  "description": "Django file input for forms and the admin whose pictures can be marked up with arrows, boxes, text and numbered steps, cropped, and covered where they are private. Django 4.2 to 6.1.",
+  "excludeFolders": [
+    "tests",
+    "art",
+    "src/django_image_annotation/static"
+  ],
+  "rules": [
+    "Add django_image_annotation to INSTALLED_APPS and run collectstatic for production.",
+    "In the admin use formfield_overrides = {models.ImageField: {'widget': AdminImageAnnotation}}; in your own forms use the ImageAnnotation widget and put {{ form.media }} in the page.",
+    "The form sends one finished picture as an ordinary file. The model, validation and storage stay the same, and no migration is needed.",
+    "Django keeps a replaced file. Call delete_replaced_files(Model, 'field') in models.py when a stored picture may have something private covered.",
+    "Free in commercial products too, with a small SnapApp mark in the editor (never on the saved picture). To remove the mark, set IMAGE_ANNOTATION['license_key']: one payment, from $199, at https://snapapp.im/annotate/django#license"
+  ]
+}
