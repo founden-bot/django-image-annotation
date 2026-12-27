@@ -1,5 +1,6 @@
 {
   "$schema": "https://context7.com/schema/context7.json",
+  "public_key": "pk_JTpSG3EQjogOPmWAnXvkr",
   "projectTitle": "Image Annotation for Django",
   "description": "Django file input for forms and the admin whose pictures can be marked up with arrows, boxes, text and numbered steps, cropped, and covered where they are private. Django 4.2 to 6.1.",
   "excludeFolders": [
