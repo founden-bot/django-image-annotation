@@ -112,3 +112,7 @@ IMAGE_ANNOTATION = {"license_key": "SA1..."}
 ## Tests
 
 Every version is pressed through in a real Django site and its admin, in Chrome, Firefox and Safari's engine ([the tests](https://github.com/founden-bot/django-image-annotation/tree/main/tests)). The two scripts in `static/` are built from [snapapp-annotate](https://github.com/founden-bot/snapapp-annotate/tree/main/form-field).
+
+## Agency & Creator Partner Program (30% Commission)
+
+Building client apps, starter kits, or framework tutorials? Earn **30%** on every referred SnapApp Annotate license (**$59.70** per One Product license, **$149.70** per Studio license, **$447** per Tools for Developers license; 60-day cookie, instant self-serve link, monthly payout from $25) at [snapapp.im/creators](https://snapapp.im/creators?utm_source=github&utm_medium=readme&utm_campaign=framework-partner).
